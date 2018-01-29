@@ -1,6 +1,6 @@
 There will be **two** scribes per day.  The scribes should coordinate with each other to write the notes for the day.
 
-A google servery will be sent around to collect collect possible dates and topics where people can scribe.
+A google survey will be sent around to collect collect possible dates and topics where people can scribe.
 
 ### January 29
 * M: XXXXX & YYYYY
