@@ -1,6 +1,6 @@
 There will be **two** scribes per day.  The scribes should coordinate with each other to write the notes for the day.
 
-If you are currently wait listed for the class, you can still sign up to scribe, but please put `(wait list)` next to your name.  
+A google servery will be sent around to collect collect possible dates and topics where people can scribe.
 
 ### January 29
 * M: XXXXX & YYYYY
